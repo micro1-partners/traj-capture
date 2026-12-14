@@ -1,7 +1,7 @@
 # @micro1/traj-shipper (Node)
 
 Lands your production agent's runs in micro1 trajectory storage. Four calls, zero
-dependencies, Node 18+, and it can never fail your agent.
+dependencies, Node 22+, and it can never fail your agent.
 
     npm install @micro1/traj-shipper
 
