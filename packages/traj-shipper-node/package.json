@@ -5,7 +5,7 @@
   "main": "index.js",
   "types": "index.d.ts",
   "files": ["index.js", "index.d.ts", "README.md"],
-  "engines": { "node": ">=18" },
+  "engines": { "node": ">=22" },
   "scripts": { "test": "node --test" },
   "license": "SEE LICENSE IN ../../LICENSE",
   "author": "micro1 <shanie@micro1.ai>"

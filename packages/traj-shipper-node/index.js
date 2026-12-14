@@ -12,7 +12,7 @@
  * Event methods never throw or perform network I/O. With spoolDir they synchronously
  * persist local events and acknowledgements for restart recovery. Without it, a
  * crash loses in-memory work. Completion receipts require reconciled events.
- * Zero dependencies; Node 18+ (global fetch).
+ * Zero dependencies; Node 22+ (global fetch).
  */
 const crypto = require('node:crypto');
 const fs = require('node:fs');

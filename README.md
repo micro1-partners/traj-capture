@@ -149,7 +149,7 @@ Agents that are not coding tools use the same enrollment code and land the same 
 Four calls, zero dependencies, fail-open:
 
     packages/traj-shipper-py     pip: traj-shipper          (Python 3.9+)
-    packages/traj-shipper-node   npm: @micro1/traj-shipper  (Node 18+)
+    packages/traj-shipper-node   npm: @micro1/traj-shipper  (Node 22+)
 
 Payload contract for what a turn must carry: `spec/traj-v1.schema.json` + `spec/example/`.
 
